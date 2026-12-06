@@ -1,1 +1,1 @@
-{"name": "My Finance", "short_name": "Finance", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#080808", "theme_color": "#080808", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "My Finance", "short_name": "Finance", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f3eee5", "theme_color": "#f3eee5", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
